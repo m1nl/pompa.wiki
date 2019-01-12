@@ -15,4 +15,4 @@
 
 3. All non-binary data is stored in PostgreSQL database - ORM mapping is done using ActiveRecord framework
 4. Rails engine is not used for any long-lived tasks. Phishing campaigns are processed as a number of different Sidekiq jobs (separate job for campaign processing, personalized email generation and their delivery). Jobs use Redis message queue to communicate with each other.
-5. Redis is also used to perform any possible caching - as phishing pages and emails can be personalized for each victim using [Liquid](https://shopify.github.io/liquid/) templates, intermediate results are stored in Redis to speed-up generation of rendered view.
+5. Redis is also used to perform any possible caching - as phishing pages and emails can be personalized for each victim using [Liquid](https://shopify.github.io/liquid/) templates, intermediate results are stored in Redis to speed-up generation of rendered views.
