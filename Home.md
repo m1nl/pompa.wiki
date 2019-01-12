@@ -4,5 +4,5 @@ Read for more info:
 
 * [[Getting Started]]
 * [[Glossary]]
-* [[Architecture]]
+* [[Architecture and design]]
 
