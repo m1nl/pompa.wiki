@@ -1,0 +1,7 @@
+- **mailer** - mail transfer agent (MTA) configuration
+- **target** - a potential phishing scenario victim
+- **group** - a group of targets for a phishing scenario
+- **template** - email template, goals, phishing page templates and resources
+- **victim** - a target in a specific phishing scenario
+- **scenario** - an instance of template combined with a group and mailer
+- **campaign** - a set of scenarios
