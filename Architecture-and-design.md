@@ -47,3 +47,18 @@ Here is a random cat picture for you: <img src="{{ 'cat' | resource }}">!
 Cheers,
 {{ mailer.sender_name }}
 ```
+
+4. Flexible goals (and resources)
+
+    - a goal is made by making a **HTTP request**
+    - all **reported parameters (like captured credentials)** are saved
+    - resources can be used both in **landing page** and **phishing email**
+    - **report** and **resource** helpers can be used in templates
+
+```
+{{ 'click' | report }} -> http://myphish.in/?v=<victim>&g=<goal>
+{{ 'cat' | resource }} -> http://myphish.in/?r=<resource>
+
+Dynamic templates:
+{{ 'index-html' | resource }} -> http://myphish.in/?r=<resource>&v=<victim>
+```
