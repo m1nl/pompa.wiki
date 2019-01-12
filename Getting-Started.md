@@ -1,6 +1,6 @@
 ### Multi-container deployment
 
-It is recommended to run Pompa as a multi-container application using docker-compose tool. A sample repository providing a deployment base can be found here [pompa-docker](https://github.com/m1nl/pompa-docker). Please follow the included [README.md](https://github.com/m1nl/pompa-docker/blob/master/README.md) file to get started.
+It is recommended to run Pompa as a multi-container application using docker-compose tool. A sample repository providing a deployment base can be found [here](https://github.com/m1nl/pompa-docker). Please follow the included [README.md](https://github.com/m1nl/pompa-docker/blob/master/README.md) file to get started.
 
 ### Direct deployment
 
