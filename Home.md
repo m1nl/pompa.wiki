@@ -5,4 +5,5 @@ Read for more info:
 * [[Glossary]]
 * [[Getting Started]]
 * [[Architecture and design]]
+* [[Demo videos]]
 
