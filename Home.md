@@ -1,0 +1,7 @@
+Pompa is a fully-featured spear-phishing toolkit, designed to be used in deployments of any size. It is composed of Ember.js powered web frontend and backend written in Ruby on Rails. Although Pompa backend is a monolith Ruby application, its two main components - JSON REST API and Sidekiq job queue - can be run separately and _should_ scale well to meet performance requirement of any workload.
+
+Read for more info:
+
+* [[Getting Started]]
+
+
