@@ -10,4 +10,4 @@ Of course, it is perfectly OK to run Pompa directly, without using containers. I
 3. PostgreSQL database instance (9.6+) with several extensions, as described in README for [pompa-api](https://github.com/m1nl/pompa-api)
 4. Redis instance with a slightly modified configuration, as described in README for [pompa-api](https://github.com/m1nl/pompa-api)
 
-Please follow README files for [web frontend](https://github.com/m1nl/pompa) and [Ruby backend](https://github.com/m1nl/pompa-api) for further steps and give me a feedback if something is not clear.
+Please follow README files for [web frontend](https://github.com/m1nl/pompa) and [Ruby backend](https://github.com/m1nl/pompa-api) for further steps and give me a feedback if something is not clear. You can also take a look at Dockerfiles and configuration in [pompa-docker](https://github.com/m1nl/pompa-docker) repository as they include all steps and customizations required to build and run Pompa.
