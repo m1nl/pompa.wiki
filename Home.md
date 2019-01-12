@@ -5,5 +5,7 @@ Read for more info:
 * [[Glossary]]
 * [[Getting Started]]
 * [[Architecture and design]]
+* [[Data model and Liquid helpers]]
+* [[Creating and running your campaign]]
 * [[Demo videos]]
 
