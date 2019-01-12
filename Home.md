@@ -3,5 +3,6 @@ Pompa is a fully-featured spear-phishing toolkit, designed to be used in deploym
 Read for more info:
 
 * [[Getting Started]]
+* [[Glossary]]
 * [[Architecture]]
 
