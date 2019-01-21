@@ -2,13 +2,13 @@
 
 [[images/new-mailer.png|new-mailer]]
 
-# Group and target
+# Group + Target
 
 [[images/new-group.png|new-group]]
 
 [[images/new-target.png|new-target]]
 
-# Template, resource and goal
+# Template + Resource + Goal
 
 [[images/new-template.png|new-template]]
 
@@ -32,7 +32,7 @@ Hello {{ victim.display_name }}!
 
 **Remember to save the template!**
 
-### Campaign and scenario
+### Campaign + Scenario
 
 [[images/new-campaign.png|new-campaign]]
 
