@@ -78,9 +78,9 @@ In order to provide a better user experience, Pompa provides several custom Liqu
 
 Pompa can be considered as a very compact CMS, which enables you to upload a number of resources and access them in a comfortable way. The public endpoint allows you to access a given resource by providing its code.
 
-> when the public API endpoint is exposed on hxxp://localhost/, you can access any resource using its code by querying the API with **r**&nbsp;parameter. That gives you the following URL for a sample resource hxxp://localhost/api/public/?r=eKDYuFNn .
+> When the public endpoint is exposed on hxxp://localhost/, you can access any resource using its code by querying the API with **r**&nbsp;parameter. That gives you the following URL for a sample resource hxxp://localhost/api/public/?r=eKDYuFNn .
 
-The author understands that querying the resource using its name is way more elegant and intuitive. That is why, Pompa provides a custom Liquid helper, which transforms a name of a resource into URL. It combines the **Base URL** of a template, which is equivalent to the public API endpoint address, with a resource code and returns a full address of a given resource.
+The author understands that querying the resource using its name is way more elegant and intuitive. That is why, Pompa provides a custom Liquid helper, which transforms a name of a resource into URL. It combines the **Base URL** of a template, which is equivalent to the public endpoint address, with a resource code and returns a full address of a given resource.
 
 ```
 {{ 'logo-png' | resource }}             -> hxxp://localhost/api/public/?r=eKDYuFNn
@@ -116,9 +116,9 @@ You can provide an additional argument to __resource__ helper, which enables you
 
 As mentioned before, goals in Pompa are plain HTTP requests, made in a context of a phishing victim. In order to report that a specific goal has been fulfilled, a request containing goal and victim codes has to be made.
 
-> when the public API endpoint is exposed on hxxp://localhost/, you can report that a goal has been fulfilled by querying the API with **g**&nbsp;and **v**&nbsp;parameters. That gives you the following URL for a sample report hxxp://localhost/?g=wwDvU7ie&v=iH701kjsvg .
+> When the public endpoint is exposed on hxxp://localhost/, you can report that a goal has been fulfilled by querying the API with **g**&nbsp;and **v**&nbsp;parameters. That gives you the following URL for a sample report hxxp://localhost/?g=wwDvU7ie&v=iH701kjsvg .
 
-Again, the author understands that reporting a goal using its name is way more elegant and intuitive. That is why, Pompa provides a custom Liquid helper, which transforms a name of a goal into URL. It combines the **Base URL** of a template, which is equivalent to the public API endpoint address, with goal and victim codes and returns a full address for a given report.
+Again, the author understands that reporting a goal using its name is way more elegant and intuitive. That is why, Pompa provides a custom Liquid helper, which transforms a name of a goal into URL. It combines the **Base URL** of a template, which is equivalent to the public endpoint address, with goal and victim codes and returns a full address for a given report.
 
 ```
 {{ 'View a message' | report }}             -> hxxp://localhost/?g=wwDvU7ie&v=iH701kjsvg
