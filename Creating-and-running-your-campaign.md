@@ -30,7 +30,7 @@ Hello {{ victim.display_name }}!
 
 [[images/input-html-template.png|input-html-template]]
 
-**Remember to save template**
+**Remember to save the template!**
 
 ### Campaign
 
@@ -39,3 +39,5 @@ Hello {{ victim.display_name }}!
 [[images/new-scenario.png|new-scenario]]
 
 [[images/start-campaign.png|start-campaign]]
+
+**Check your e-mail**
