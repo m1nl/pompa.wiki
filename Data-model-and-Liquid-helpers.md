@@ -1,6 +1,6 @@
 ### Liquid templates in Pompa
 
-Pompa is using [Liquid templates](https://shopify.github.io/liquid/) in order to provide a flexible way to create customized phishing campaigns. Liquid templates can be inputted in many fields in the phishing template. Each field, which accepts Liquid syntax is marked in the following way in the web interface. Full reference for the Liquid template syntax can be found [here](https://shopify.github.io/liquid/).
+Pompa is using [Liquid templates](https://shopify.github.io/liquid/) in order to provide a flexible way to create customized phishing campaigns. Liquid templates can be inputted in many fields in the phishing template. Each field, which accepts Liquid syntax is annotated in the web interface. Full reference for the Liquid template syntax can be found [here](https://shopify.github.io/liquid/).
 
 [[images/liquid-template-mark.png|liquid-template-mark]]
 
