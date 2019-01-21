@@ -65,7 +65,8 @@ When a given field is rendered in the context of a phishing victim, a data model
 }
 ```
 
-As you can see, the subject for an email is fully customized. This effect can be achieved by inputting the following template into the subject field:
+As you can see, the subject for an email is fully customized. This effect can be achieved by inputting the following template into the subject field, in the web interface.
+
 ```
 Hello {{ victim.display_name }}!
 ```
