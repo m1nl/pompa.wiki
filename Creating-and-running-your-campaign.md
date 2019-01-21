@@ -40,4 +40,4 @@ Hello {{ victim.display_name }}!
 
 [[images/start-campaign.png|start-campaign]]
 
-**Check your e-mail**
+**Check your e-mail :)**
