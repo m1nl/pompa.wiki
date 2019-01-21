@@ -76,7 +76,7 @@ In order to provide a better user experience, Pompa provides several custom Liqu
 
 #### Resources
 
-Pompa can be considered as a very compact CMS, which enables you to upload a number of resources and access them in a comfortable way. The public endpoint allows you to access a given resource, by providing its code.
+Pompa can be considered as a very compact CMS, which enables you to upload a number of resources and access them in a comfortable way. The public endpoint allows you to access a given resource by providing its code.
 
 > when the public API endpoint is exposed on hxxp://localhost/, you can access any resource using its code by querying the API, providing **r**&nbsp;parameter. That gives you the following URL for a sample resource hxxp://localhost/api/public/?r=eKDYuFNn .
 
