@@ -1,6 +1,6 @@
 ### Liquid templates in Pompa
 
-Pompa is using [Liquid templates](https://shopify.github.io/liquid/) in order to provide a flexible way to create customized phishing campaigns. Liquid templates can be inputted in many fields in the phishing template. Each field, which accepts Liquid syntax is annotated in the web interface. Full reference for the Liquid template syntax can be found [here](https://shopify.github.io/liquid/).
+Pompa is using [Liquid templates](https://shopify.github.io/liquid/) in order to provide a flexible way to create customized phishing campaigns. Liquid templates can be inputted in many fields in the phishing template. Each field, which accepts Liquid syntax, is annotated in the web interface. Full reference for the Liquid template syntax can be found [here](https://shopify.github.io/liquid/).
 
 [[images/liquid-template-mark.png|liquid-template-mark]]
 
@@ -65,18 +65,18 @@ When a given field is rendered in the context of a phishing victim, a data model
 }
 ```
 
-As you can see, the subject for an email is fully customized. This effect can be achieved by inputting the following template into subject field:
+As you can see, the subject for an email is fully customized. This effect can be achieved by inputting the following template into the subject field:
 ```
 Hello {{ victim.display_name }}!
 ```
 
 ### Custom Liquid helpers
 
-In order to provide better user experience, Pompa provides several custom Liquid helpers, which allow you to generate URIs for various resources or phishing campaign goals.
+In order to provide a better user experience, Pompa provides several custom Liquid helpers, which enable you to generate URLs for various resources or phishing campaign goals.
 
 #### Resources
 
-Pompa can be considered as a very compact CMS, which allows you to upload a number of resources and access them in a comfortable way. The public endpoint allows you to access a given resource, by providing its code.
+Pompa can be considered as a very compact CMS, which enables you to upload a number of resources and access them in a comfortable way. The public endpoint allows you to access a given resource, by providing its code.
 
 > when the public API endpoint is exposed on hxxp://localhost/, you can access any resource using its code by querying the API, providing **r**&nbsp;parameter. That gives you the following URL for a sample resource hxxp://localhost/api/public/?r=eKDYuFNn .
 
@@ -94,7 +94,7 @@ One can say that this syntax cannot be used to embed images in the e-mails in an
 <img src="{{ 'logo-png' | embed }}">  -> <img src="cid:eKDYuFNn">
 ```
 
-Another promising feature of Pompa is a mechanism, which allows you upload **any file containing Liquid template language**. This allows you to include custom CSS, JS and other stuff in the phishing landing page by referencing their names. Of course, on top of that, you can still access all fields of the basic data model for a given phishing victim.
+Another promising feature of Pompa is a mechanism, which enables you upload **any file containing Liquid template language**. This allows you to include custom CSS, JS and other stuff in the phishing landing page by referencing their names. Of course, on top of that, you can still access all fields of the basic data model for a given phishing victim.
 
 [[images/resource-as-a-template.png|resource-as-a-template]]
 
@@ -116,7 +116,7 @@ You can provide additional argument to __resource__ helper, which enables you to
 
 As mentioned before, goals in Pompa are plain HTTP requests, made in a context of a given victim. In order to report that a specific goal has been fulfilled, a request containing goal and victim codes has to be made.
 
-> when the public API endpoint is exposed on hxxp://localhost/, you can report that goal has been fulfilled by querying the API, providing **g**&nbsp;and **v**&nbsp;parameters. That gives you the following URL for a sample report hxxp://localhost/?g=wwDvU7ie&v=iH701kjsvg .
+> when the public API endpoint is exposed on hxxp://localhost/, you can report that a goal has been fulfilled by querying the API, providing **g**&nbsp;and **v**&nbsp;parameters. That gives you the following URL for a sample report hxxp://localhost/?g=wwDvU7ie&v=iH701kjsvg .
 
 Again, the author understands reporting the goal using its name is way more elegant and intuitive. That is why, Pompa provides a custom Liquid helper, which transforms a name of a goal into URL. It combines the **Base URL** of a template, which is equivalent to the public API endpoint address, with goal and victim codes and returns a full address for a given report.
 
