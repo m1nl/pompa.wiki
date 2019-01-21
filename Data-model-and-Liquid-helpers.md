@@ -78,7 +78,7 @@ In order to provide better user experience, Pompa provides several custom Liquid
 
 Pompa can be considered as a very compact CMS, which allows you to upload a number of resources and access them in a comfortable way. The public endpoint allows you to access a given resource, by providing its code.
 
-> when the public API endpoint is exposed on hxxp://localhost/, you can access any resource using its code by querying the API, providing **r**&nbsp;parameter. That gives the following unique URL for a resource hxxp://localhost/api/public/?r=eKDYuFNn .
+> when the public API endpoint is exposed on hxxp://localhost/, you can access any resource using its code by querying the API, providing **r**&nbsp;parameter. That gives the following unique URL for a sample resource hxxp://localhost/api/public/?r=eKDYuFNn .
 
 The author understands that querying the resource using the name is way more elegant and intuitive. That is why, Pompa provides a custom Liquid helper, which transforms a name of a resource into URL. It combines the **Base URL** of a template, which is equivalent to the public API endpoint address, with a resource code and returns a full address of a given resource.
 
@@ -94,12 +94,20 @@ One can say that this syntax cannot be used to embed images in the e-mails in an
 <img src="{{ 'logo-png' | embed }}">  -> <img src="cid:eKDYuFNn">
 ```
 
-Another promising feature of Pompa is a mechanism, which allows you upload **any Liquid template as another resource**. This allows you to include custom CSS, JS and other stuff in the phishing landing page by referencing their names.
+Another promising feature of Pompa is a mechanism, which allows you upload **any file containing Liquid template language**. This allows you to include custom CSS, JS and other stuff in the phishing landing page by referencing their names. Of course, on top of that, you can still access all fields of the basic data model for a given phishing victim.
 
 [[images/resource-as-a-template.png|resource-as-a-template]]
+
+You can use the following syntax to include CSS in the landing page HTML.
 
 ```
 <title>Free coupons!</title>
 <link href="{{ 'bootstrap-css' | resource }}" rel="stylesheet"/>
 <link href="{{ 'theme-css' | resource }}" rel="stylesheet"/>
 ```
+
+#### Goals
+
+As mentioned before, goals in Pompa are plain HTTP requests, made in a context of a given victim. In order to report that a specific goal has been fulfilled, a request containing goal and victim codes has to be made.
+
+> when the public API endpoint is exposed on hxxp://localhost/, you can report that goal has been fulfilled by querying the API, providing **g**&nbsp;and **v**&nbsp;parameters. That gives the following unique URL for a sample report resource hxxpp://localhost/?g=wwDvU7ie&v=iH701kjsvg .
