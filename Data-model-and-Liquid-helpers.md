@@ -94,7 +94,7 @@ One can say that this syntax cannot be used to embed images in the e-mails in an
 <img src="{{ 'logo-png' | embed }}">  -> <img src="cid:eKDYuFNn">
 ```
 
-Another promising feature of Pompa is a mechanism, which enables you upload **any file containing Liquid template language**. This allows you to include custom CSS, JS and other stuff in the phishing landing page by referencing their names. Of course, on top of that, you can still access all fields of the basic data model for a given phishing victim.
+Another promising feature of Pompa is a mechanism, which enables you upload **any file containing Liquid template language**. This allows you to include custom CSS, JS and other stuff in the phishing landing page by referencing their names. Of course, on top of that, you can still access all fields of the basic data model for a phishing victim.
 
 [[images/resource-as-a-template.png|resource-as-a-template]]
 
@@ -106,7 +106,7 @@ You can use the following syntax to include CSS in the landing page HTML.
 <link href="{{ 'theme-css' | resource }}" rel="stylesheet"/>
 ```
 
-You can provide an additional argument to __resource__ helper, which enables you to force a browser to download a file with a given filename (i.e. malware with a personalized filename).
+You can provide an additional argument to __resource__ helper, which enables you to force a browser to download a file with a custom filename (i.e. malware dropper).
 
 ```
 {% assign filename = victim.display_name | append: '.exe' %}{{ 'malware-exe' | resource: filename }}
@@ -114,7 +114,7 @@ You can provide an additional argument to __resource__ helper, which enables you
 
 #### Goals
 
-As mentioned before, goals in Pompa are plain HTTP requests, made in a context of a given victim. In order to report that a specific goal has been fulfilled, a request containing goal and victim codes has to be made.
+As mentioned before, goals in Pompa are plain HTTP requests, made in a context of a phishing victim. In order to report that a specific goal has been fulfilled, a request containing goal and victim codes has to be made.
 
 > when the public API endpoint is exposed on hxxp://localhost/, you can report that a goal has been fulfilled by querying the API with **g**&nbsp;and **v**&nbsp;parameters. That gives you the following URL for a sample report hxxp://localhost/?g=wwDvU7ie&v=iH701kjsvg .
 
@@ -135,7 +135,7 @@ For tracking e-mail / page open events, Pompa provides you a specialized helper 
 {{ 'View a message' | track }} -> <img src="hxxp://localhost/?g=wwDvU7ie&v=iH701kjsvg" alt="" width="1" height="1" />'
 ```
 
-You can provide an additional argument to __report__ helper, which enables you to make a redirection. It is useful to create links, which are reported to Pompa and later, redirect the victim to a legitimate site.
+You can provide an additional argument to __report__ helper, which enables you to make a redirection. It can be used to create links, which are reported to Pompa and later, redirect the victim to a legitimate site.
 
 ```
 <a href="{{ 'View a message' | report: 'https://www.gmail.com' }}">Login</a>
