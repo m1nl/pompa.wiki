@@ -106,6 +106,12 @@ You can use the following syntax to include CSS in the landing page HTML.
 <link href="{{ 'theme-css' | resource }}" rel="stylesheet"/>
 ```
 
+You can provide additional argument to __resource__ helper, which enables you to force a browser to download a file with a given filename (i.e. malware with a personalized filename).
+
+```
+{% assign filename = victim.display_name | append: '.exe' %}{{ 'malware-exe' | resource: filename }}
+```
+
 #### Goals
 
 As mentioned before, goals in Pompa are plain HTTP requests, made in a context of a given victim. In order to report that a specific goal has been fulfilled, a request containing goal and victim codes has to be made.
@@ -123,8 +129,14 @@ Pompa dynamically recognizes, when a given report is requested as an image and s
 
 [[images/victim-report-parameters.png|victim-report-parameters]]
 
-For tracking e-mail / page open events, Pompa provides you a specialized helper for rendering tracking pixels.
+For tracking e-mail / page open events, Pompa provides you a specialized helper for creating "invisible" tracking pixels.
 
 ```
 {{ 'View a message' | track }} -> <img src="hxxp://localhost/?g=wwDvU7ie&v=iH701kjsvg" alt="" width="1" height="1" />'
+```
+
+You can provide additional argument to __report__ helper, which enables you to make a redirection. It is useful to create links, which are reported to Pompa and later, redirect the victim to a legitimate site.
+
+```
+<a href="{{ 'View a message' | report: 'https://www.gmail.com' }}">Login</a>
 ```
