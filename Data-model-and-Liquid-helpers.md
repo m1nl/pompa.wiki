@@ -4,7 +4,7 @@ Pompa is using [Liquid templates](https://shopify.github.io/liquid/) in order to
 
 [[images/liquid-template-mark.png|liquid-template-mark]]
 
-When a given field is rendered in the context of a phishing victim, a data model is passed to the Liquid template engine. The data model includes fields, which describe victim and all related entities. Pompa builds the data model by serializing database objects into a hash, which can also be expressed in JSON format. A sample data model is provided below for a reference.
+When a given field is rendered in the context of a phishing victim, a data model is passed to the Liquid template engine. The data model includes fields, which describe victim and all related entities. Pompa builds the data model by serializing database objects into a hash, which can be also expressed in JSON format. A sample data model is provided below for a reference.
 
 ```
 {
