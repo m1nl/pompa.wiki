@@ -123,4 +123,8 @@ Pompa dynamically recognizes, when a given report is requested as an image and s
 
 [[images/victim-report-parameters.png|victim-report-parameters]]
 
-For tracking e-mail open events, Pompa provides you a specialized 
+For tracking e-mail / page open events, Pompa provides you a specialized helper for rendering tracking pixels.
+
+```
+{{ 'View a message' | track }} -> <img src="hxxp://localhost/?g=wwDvU7ie&v=iH701kjsvg" alt="" width="1" height="1" />'
+```
