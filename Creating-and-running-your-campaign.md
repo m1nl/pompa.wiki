@@ -32,7 +32,7 @@ Hello {{ victim.display_name }}!
 
 **Remember to save the template!**
 
-### Campaign + Scenario
+# Campaign + Scenario
 
 [[images/new-campaign.png|new-campaign]]
 
