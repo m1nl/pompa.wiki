@@ -75,7 +75,7 @@ Hello {{ victim.display_name }}!
 
 In order to provide a better user experience, Pompa provides several custom Liquid helpers, which enable you to generate URLs for various resources or phishing campaign goals.
 
-#### Resources
+#### General resources
 
 Pompa can be considered as a very compact CMS, which enables you to upload a number of resources and access them in a comfortable way. The public endpoint allows you to access a given resource by providing its code.
 
@@ -99,7 +99,7 @@ Another promising feature of Pompa is a mechanism, which enables you upload **an
 
 [[images/resource-as-a-template.png|resource-as-a-template]]
 
-You can use the following syntax to include CSS in the landing page HTML.
+You can use the following syntax to include CSS resources in the landing page HTML.
 
 ```
 <title>Free coupons!</title>
@@ -107,13 +107,21 @@ You can use the following syntax to include CSS in the landing page HTML.
 <link href="{{ 'theme-css' | resource }}" rel="stylesheet"/>
 ```
 
-You can provide an additional argument to __resource__ helper, which enables you to force a browser to download a file with a custom filename (i.e. malware dropper).
+You can also render the content of a resource directly, using __render__ helper.
 
 ```
-{% assign filename = victim.display_name | append: '.exe' %}{{ 'malware-exe' | resource: filename }}
+<script>{{ 'custom-js' | render }}</script>
 ```
 
-#### Goals
+#### File downloads
+
+You can provide an additional argument to __resource__ helper, which enables you to force a browser to download a file with a custom filename. Internally, it uses **content-disposition** header to make browser download the file instead of rendering it.
+
+```
+{% assign filename = victim.display_name | append: '.exe' %}<a href="{{ 'malware-exe' | resource: filename }}">Click me!</a>
+```
+
+#### Flexible goals
 
 As mentioned before, goals in Pompa are plain HTTP requests, made in a context of a phishing victim. In order to report that a specific goal has been fulfilled, a request containing goal and victim codes has to be made.
 
