@@ -8,5 +8,5 @@ Read for more info:
 * [[Templates, data model and helpers]]
 * [[Creating and running your campaign]]
 * [[Sample templates]]
-* [[Demo videos]]
+* [[Demo videos and speeches]]
 
