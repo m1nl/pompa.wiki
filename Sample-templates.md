@@ -1,0 +1,3 @@
+- [Login form](sample-templates/login-form-sample.zip)
+- [VBS attachment](sample-templates/vbs-attachment-sample.zip)
+- [Staged PS1 attachment](sample-templates/staged-ps1-attachment-sample.zip)

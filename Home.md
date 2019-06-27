@@ -7,5 +7,6 @@ Read for more info:
 * [[Architecture and design]]
 * [[Templates, data model and helpers]]
 * [[Creating and running your campaign]]
+* [[Sample templates]]
 * [[Demo videos]]
 
