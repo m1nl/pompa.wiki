@@ -75,7 +75,7 @@ Hello {{ victim.display_name }}!
 
 In order to provide a better user experience, Pompa provides several custom Liquid helpers, which enable you to generate URLs for various resources or phishing campaign goals.
 
-#### General resources
+#### Flexible resource management
 
 Pompa can be considered as a very compact CMS, which enables you to upload a number of resources and access them in a comfortable way. The public endpoint allows you to access a given resource by providing its code.
 
@@ -113,15 +113,23 @@ You can also render the content of a resource directly, using __render__ helper.
 <script>{{ 'custom-js' | render }}</script>
 ```
 
-#### File downloads
+##### Arbitrary URL path
 
-You can provide an additional argument to __resource__ helper, which enables you to force a browser to download a file with a custom filename. Internally, it uses **content-disposition** header to make browser download the file instead of rendering it.
+You can provide an additional argument to __resource__ helper, which enables you to add an arbitrary path to the resource URL. This feature can be used to mimic a well-known URL, used by a legitimate application.
 
 ```
-{% assign filename = victim.display_name | append: '.exe' %}<a href="{{ 'malware-exe' | resource: filename }}">Click me!</a>
+<a href="{{ 'login-html' | resource: 'jira/login.jsp' }}">Login</a>
 ```
 
-#### Flexible goals
+##### File downloads
+
+You can provide another argument to __resource__ helper, which enables you to force a browser to download a file with a custom filename. Internally, it uses **content-disposition** header to make browser download the file instead of rendering it.
+
+```
+{% assign filename = victim.display_name | append: '.exe' %}<a href="{{ 'malware-exe' | resource: 'readme.txt', filename }}">Click me!</a>
+```
+
+#### Flexible goal management
 
 As mentioned before, goals in Pompa are plain HTTP requests, made in a context of a phishing victim. In order to report that a specific goal has been fulfilled, a request containing goal and victim codes has to be made.
 
